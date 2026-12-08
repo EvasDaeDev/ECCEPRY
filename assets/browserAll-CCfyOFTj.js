@@ -1,0 +1,1 @@
+import{e as i,C as e}from"./ParticleBuffer-BGdLjdsu.js";import{AccessibilitySystem as t,accessibilityTarget as a,EventSystem as m,FederatedContainer as r,DOMPipe as s}from"./lib-BIki33Za.js";import"./webworkerAll-C5EdRdxn.js";import"./game-C_Rr1im1.js";i.add(t);i.mixin(e,a);i.add(m);i.mixin(e,r);i.add(s);
